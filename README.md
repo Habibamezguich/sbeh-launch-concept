@@ -1,5 +1,7 @@
 # Sbeh, a launch concept
 
+[![tests](https://github.com/Habibamezguich/sbeh-launch-concept/actions/workflows/tests.yml/badge.svg)](https://github.com/Habibamezguich/sbeh-launch-concept/actions/workflows/tests.yml)
+
 **[Open the concept](https://habibamezguich.github.io/sbeh-launch-concept/)**
 
 > **Sbeh is an invented brand.** There is no client and there are no results here. It shows how I would plan a launch.
