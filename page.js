@@ -35,4 +35,5 @@ function simulate() {
   $("per").textContent = `${number(r.perOrder, 2)} DT`; $("keep").textContent = `${number(r.keep, 2)} DT`;
   $("even").textContent = `With these prices, ${number(r.breakEven, 1)}% of visitors must order for the ads to pay for themselves.${r.pays ? "" : " Below that, the plan depends on people ordering again."}`;
 }
-$("budget").addEventListener("input", simulate); simulate();
+$("budget").addEventListener("input", simulate); $("budget").addEventListener("reset", () => setTimeout(simulate)); // the sliders move just after this event
+ simulate();
