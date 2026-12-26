@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sbeh: a launch concept for an invented brand</title>
+  <meta name="description" content="A launch plan for Sbeh, an invented Tunisian breakfast bar: positioning, messages, six-week plan and budget simulator.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <p class="notice"><b>Concept.</b> Sbeh is an invented brand. There is no client and there are no results here, only the way I would plan a launch.</p>
+  <header class="hero">
+    <div class="wrap">
+      <h1>Breakfast,<br>on your way out.</h1>
+      <p>Sbeh means “morning” in Tunisia. The idea: turn bsissa, the traditional mix of roasted and ground cereals and pulses, into a bar you can eat on the way to work.</p>
+    </div>
+    <svg class="sun" viewBox="0 0 600 300" aria-hidden="true"><g id="rays"></g></svg>
+    <div class="bar" role="img" aria-label="Drawing of the Sbeh bar in its wrapper"><span>sbeh</span><small>Bsissa and dates</small></div>
+  </header>
+
+  <main>
+    <section class="wrap brief">
+      <h2>The bet</h2>
+      <div class="three">
+        <p><b>Who it is for</b>People aged 20 to 35 who leave home early, skip breakfast and grew up with bsissa at their grandparents’ table.</p>
+        <p><b>What it replaces</b>The croissant bought in a hurry and the imported cereal bar, more than bsissa itself.</p>
+        <p><b>What it promises</b>The breakfast you already trust, without the bowl, the spoon and the ten minutes.</p>
+      </div>
+      <p class="hint">These are guesses. The first two weeks of the plan exist to prove them wrong.</p>
+    </section>
+
+    <section class="messages">
+      <div class="wrap split">
+        <div>
+          <h2>Three messages, one test</h2>
+          <p>Same bar, same picture, three reasons to buy. Choose one to see its ad.</p>
+          <div class="choices" id="choices" role="group" aria-label="Messages"></div>
+          <p id="reason" aria-live="polite"></p>
+        </div>
+        <figure class="ad"><div class="ad-top"><b>Sbeh</b><span>Sponsored example</span></div><p id="ad-text"></p><div class="ad-pic"><div class="bar small"><span>sbeh</span><small>Bsissa and dates</small></div></div><div class="ad-foot"><b id="ad-title"></b><span class="fake">Order a box</span></div></figure>
+      </div>
+    </section>
+
+    <section class="wrap plan">
+      <h2>Six weeks, and a reason to stop</h2>
+      <ol>
+        <li><b>Weeks 1 and 2</b><h3>Listen</h3><p>Fifteen short interviews and a tasting near a metro station. Write down their words, not ours.</p><em>Go on if most people would swap their usual breakfast for it.</em></li>
+        <li><b>Week 3</b><h3>Test the message</h3><p>Three ads, the same small budget each, one landing page. Judge them on boxes ordered, not on likes.</p><em>Go on with one message only.</em></li>
+        <li><b>Weeks 4 and 5</b><h3>Launch</h3><p>Put the budget behind the winner. Add coffee shops near offices and one email the day after delivery.</p><em>Pause the ads if an order costs more than it earns.</em></li>
+        <li><b>Week 6</b><h3>Decide</h3><p>Look at who ordered a second box. A first order proves the ad, a second one proves the bar.</p><em>Scale only if people come back.</em></li>
+      </ol>
+    </section>
+
+    <section class="budget">
+      <div class="wrap split">
+        <div>
+          <h2>Would the ads pay for themselves?</h2>
+          <p>Every number here is an assumption to replace with the real one after week 3. Move them and see what breaks first.</p>
+          <form id="budget">
+            <label>Ad budget <output></output><input name="budget" data-unit=" DT" type="range" min="500" max="10000" step="100" value="3000"></label>
+            <label>Cost of one click <output></output><input name="click" data-unit=" DT" data-d="2" type="range" min="0.1" max="2" step="0.05" value="0.4"></label>
+            <label>Visitors who order <output></output><input name="rate" data-unit="%" data-d="1" type="range" min="0.5" max="8" step="0.1" value="2.5"></label>
+            <label>Average order <output></output><input name="basket" data-unit=" DT" type="range" min="10" max="120" step="1" value="36"></label>
+            <label>Margin on an order <output></output><input name="margin" data-unit="%" type="range" min="10" max="80" step="1" value="45"></label>
+          </form>
+        </div>
+        <div class="result" aria-live="polite"><h3 id="verdict"></h3><dl><div><dt>Visits</dt><dd id="visits"></dd></div><div><dt>Orders</dt><dd id="orders"></dd></div><div><dt>Cost of one order</dt><dd id="per"></dd></div><div><dt>Earned on one order</dt><dd id="keep"></dd></div></dl><p id="even"></p></div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">A concept by <a href="https://habiba-mezguich-portfolio.pages.dev">Habiba Mezguich</a>. My real work is in my portfolio.</footer>
+  <script src="logic.js"></script>
+  <script src="page.js"></script>
+</body>
+</html>
