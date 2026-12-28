@@ -23,7 +23,7 @@ Every number in the simulator is an assumption to replace with a real one.
 
 Three small files, no installation: `logic.js` holds the rules, `page.js` the page and `tests/` the checks. Open `index.html` in a browser, or run the tests with `node --test`.
 
-The brand, the wrapper and the page are my own concept, vibe coded with Claude.
+The brand, the wrapper and the page are my own concept, built with Claude (AI-assisted development).
 
 ## Licence
 
